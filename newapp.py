@@ -1,1 +1,2 @@
-print("hello from main branch")
+name=input("Enter name:")
+print("hello ",name)
